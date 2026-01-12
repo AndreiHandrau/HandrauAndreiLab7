@@ -60,11 +60,15 @@
 		<PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
 		<PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="10.0.0" />
 		<PackageReference Include="sqlite-net-pcl" Version="1.9.172" />
+		<PackageReference Include="SQLiteNetExtensions" Version="2.1.0" />
 	</ItemGroup>
 
 	<ItemGroup>
 	  <Compile Update="ListEntryPage.xaml.cs">
 	    <DependentUpon>ListEntryPage.xaml</DependentUpon>
+	  </Compile>
+	  <Compile Update="ProductPage.xaml.cs">
+	    <DependentUpon>ProductPage.xaml</DependentUpon>
 	  </Compile>
 	</ItemGroup>
 
@@ -76,6 +80,9 @@
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
 	  <MauiXaml Update="ListPage.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
+	  <MauiXaml Update="ProductPage.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
 	</ItemGroup>
